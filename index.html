@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Cat API</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <!-- Cat Image -->
+        <img id="catImage" src="" alt="Random Cat" />
+        <h1 class="tags">Tags: <span id="cat-tags"></span></h1>
+      </div>
+
+      <div class="right">
+        <div class="card">
+          <h3>Random Cat</h3>
+
+          <p>Get a completely random cat image.</p>
+          <div class="input-container">
+            <button id="randomCatBtn" class="btn">Get Random Cat</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Cat by Tag</h3>
+          <p>Get a cat with specific tags (e.g., cute, orange).</p>
+          <div class="input-container">
+            <input
+              id="catByTagInput"
+              type="text"
+              placeholder="Enter tags (cute, orange)"
+            />
+            <button id="catByTagBtn" class="btn">Get Cat based on tag</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Cat Saying Text</h3>
+          <p>Get a cat with custom text.</p>
+          <div class="input-container">
+            <input
+              id="catSayingTextInput"
+              type="text"
+              placeholder="Enter text for cat"
+            />
+            <button id="catSayingTextBtn" class="btn">Get Cat saying something</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Image Size</h3>
+          <div class="input-container">
+            <select id="catImageSizeSelect">
+              <option>XSmall</option>
+              <option>Small</option>
+              <option>Medium</option>
+              <option>Large</option>
+            </select>
+            <button id="catImageSizeBtn" class="btn">Get Cat based on size</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
